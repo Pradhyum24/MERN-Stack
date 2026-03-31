@@ -1,0 +1,12 @@
+#top-section{
+    padding: 10px;
+    border: 2px solid black;
+}
+a{
+    color: black;
+}
+
+ol{
+    margin: 0;
+    padding: 0;
+}
